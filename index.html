@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>पोस्टल लाइफ इंश्योरेंस - सरकारी सुरक्षा</title>
+    <style>
+        /* ---------- यह CSS कोड है: डिजाइन और स्टाइल ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            /* बैकग्राउंड इमेज सेट करें - यहाँ अपनी इमेज का नाम दें */
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .main-card {
+            max-width: 1100px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            backdrop-filter: blur(5px);
+            border: 1px solid #ff9933; /* भगवा रंग */
+        }
+
+        /* हेडर सेक्शन - लोगो और टाइटल */
+        .header {
+            background: linear-gradient(90deg, #000080 0%, #0000b0 100%); /* नेवी ब्लू */
+            padding: 20px 30px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 5px solid #ff9933; /* केसरिया */
+        }
+
+        .logo-area {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo-area img {
+            height: 70px;
+            width: auto;
+            background: white;
+            padding: 5px;
+            border-radius: 10px;
+        }
+
+        .header-title h1 {
+            color: white;
+            font-size: 28px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header-title p {
+            color: #ffcc00;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* कंटेंट एरिया - दो हिस्सों में बंटा */
+        .content-area {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 30px;
+            gap: 30px;
+        }
+
+        .info-section {
+            flex: 1 1 300px;
+        }
+
+        .info-section h2 {
+            color: #000080;
+            font-size: 32px;
+            margin-bottom: 15px;
+            border-left: 8px solid #ff9933;
+            padding-left: 15px;
+        }
+
+        .benefits {
+            background: #f0f8ff;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .benefits ul {
+            list-style: none;
+        }
+
+        .benefits li {
+            margin: 15px 0;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefits li span {
+            background: #000080;
+            color: white;
+            width: 30px;
+            height: 30px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+        /* फॉर्म सेक्शन */
+        .form-section {
+            flex: 1 1 350px;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border: 1px solid #ddd;
+        }
+
+        .form-section h3 {
+            color: #000080;
+            font-size: 24px;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #ff9933;
+            padding-bottom: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #000080;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0,0,128,0.1);
+        }
+
+        .form-group textarea {
+            border-radius: 20px;
+            resize: vertical;
+        }
+
+        .btn-submit {
+            background: linear-gradient(45deg, #000080, #0000b0);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+            border: 2px solid #ff9933;
+        }
+
+        .btn-submit:hover {
+            background: #ff9933;
+            color: #000080;
+            border-color: #000080;
+        }
+
+        .footer {
+            background: #000080;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            border-top: 5px solid #ff9933;
+        }
+
+        /* मोबाइल के लिए छोटा स्क्रीन */
+        @media (max-width: 700px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .logo-area {
+                justify-content: center;
+            }
+        }
+
+        /* सबमिट होने के बाद का सफलता संदेश */
+        .success-message {
+            background: #4CAF50;
+            color: white;
+            padding: 15px;
+            border-radius: 30px;
+            text-align: center;
+            font-weight: bold;
+            margin-top: 20px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-card">
+        <!-- हेडर सेक्शन: लोगो और ट्रस्ट मैसेज -->
+        <div class="header">
+            <div class="logo-area">
+                <!-- यहाँ अपने लोगो फाइल के नाम सही से दें -->
+                <img src="india-post-logo.png" alt="India Post Logo" onerror="this.src='https://via.placeholder.com/100x80?text=IndiaPost'">
+                <img src="pli-logo.png" alt="PLI Logo" onerror="this.src='https://via.placeholder.com/100x80?text=PLI'">
+            </div>
+            <div class="header-title">
+                <h1>🇮🇳 पोस्टल लाइफ इंश्योरेंस</h1>
+                <p>सरकार की गारंटी, परिवार की सुरक्षा</p>
+            </div>
+        </div>
+
+        <!-- मुख्य सामग्री -->
+        <div class="content-area">
+            <!-- बाईं तरफ PLI के फायदे -->
+            <div class="info-section">
+                <h2>क्यों चुनें PLI?</h2>
+                <div class="benefits">
+                    <ul>
+                        <li><span>💰</span> सबसे कम प्रीमियम दरें</li>
+                        <li><span>🏡</span> डाकिए आपके द्वार तक आते हैं</li>
+                        <li><span>⭐</span> मैच्योरिटी पर बोनस</li>
+                        <li><span>🔒</span> सरकारी गारंटी, पूरी सुरक्षित</li>
+                        <li><span>📈</span> कम ब्याज पर लोन की सुविधा</li>
+                        <li><span>👨‍👩‍👧</span> परिवार के हर सदस्य के लिए योजना</li>
+                    </ul>
+                </div>
+                <!-- विश्वास दिलाने वाला संदेश -->
+                <p style="margin-top: 20px; font-style: italic; color: #555; background: #ffe; padding: 15px; border-radius: 15px;">
+                    "1884 से सेवा में, लाखों परिवारों का विश्वास"
+                </p>
+            </div>
+
+            <!-- दाईं तरफ लीड फॉर्म -->
+            <div class="form-section">
+                <h3>📝 मुफ्त जानकारी के लिए फॉर्म भरें</h3>
+                <form id="pliForm">
+                    <!-- हम फॉर्म को JavaScript से हैंडल करेंगे इसलिए action नहीं दिया -->
+                    <div class="form-group">
+                        <label>पूरा नाम <span style="color:red;">*</span></label>
+                        <input type="text" id="fullName" placeholder="जैसे: राम कुमार" required>
+                    </div>
+                    <div class="form-group">
+                        <label>जन्म तिथि <span style="color:red;">*</span></label>
+                        <input type="date" id="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label>उम्र (साल)</label>
+                        <input type="number" id="age" placeholder="जन्म तिथि से ऑटो-कैलकुलेट होगा" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label>ईमेल आईडी <span style="color:red;">*</span></label>
+                        <input type="email" id="email" placeholder="example@domain.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>मोबाइल नंबर <span style="color:red;">*</span></label>
+                        <input type="tel" id="mobile" placeholder="10 अंकों का नंबर" pattern="[0-9]{10}" required>
+                    </div>
+                    <div class="form-group">
+                        <label>पूरा पता <span style="color:red;">*</span></label>
+                        <textarea id="address" rows="3" placeholder="गली, शहर, जिला, पिन कोड" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">🚀 जानकारी भेजें</button>
+                </form>
+                <!-- सफलता का संदेश छिपा हुआ -->
+                <div id="successMessage" class="success-message">
+                    धन्यवाद! आपकी जानकारी भेज दी गई है।
+                </div>
+            </div>
+        </div>
+
+        <!-- फुटर -->
+        <div class="footer">
+            © 2026 निखिल टेंभुर्णे, डाक विभाग | पोस्टल लाइफ इंश्योरेंस | सभी अधिकार सुरक्षित
+        </div>
+    </div>
+
+    <!-- ---------- जावास्क्रिप्ट कोड: वैलिडेशन, उम्र कैलकुलेशन और फॉर्म सबमिट ---------- -->
+    <script>
+        // जब पेज लोड हो, तो डीओबी से उम्र अपने आप कैलकुलेट हो
+        document.getElementById('dob').addEventListener('change', function() {
+            let dob = new Date(this.value);
+            let today = new Date();
+            let age = today.getFullYear() - dob.getFullYear();
+            let monthDiff = today.getMonth() - dob.getMonth();
+            if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < dob.getDate())) {
+                age--;
+            }
+            document.getElementById('age').value = age;
+        });
+
+        // फॉर्म सबमिट होने पर रोकें और डेटा n8n/Google को भेजें
+        document.getElementById('pliForm').addEventListener('submit', async function(e) {
+            e.preventDefault();  // पेज रीलोड नहीं होगा
+
+            // --- हल्का वैलिडेशन ---
+            let name = document.getElementById('fullName').value.trim();
+            let dob = document.getElementById('dob').value;
+            let email = document.getElementById('email').value.trim();
+            let mobile = document.getElementById('mobile').value.trim();
+            let address = document.getElementById('address').value.trim();
+
+            if (!name || !dob || !email || !mobile || !address) {
+                alert('कृपया सभी जरूरी फील्ड भरें (लाल सितारे वाले)');
+                return;
+            }
+
+            if (mobile.length !== 10 || isNaN(mobile)) {
+                alert('मोबाइल नंबर 10 अंकों का होना चाहिए');
+                return;
+            }
+
+            // डेटा को JSON ऑब्जेक्ट में बदलें
+            let formData = {
+                name: name,
+                dob: dob,
+                age: document.getElementById('age').value,
+                email: email,
+                mobile: mobile,
+                address: address
+            };
+
+            // अब यह डेटा हम n8n वेबहुक पर भेजेंगे।
+            // नीचे दी गई URL को बाद में अपने n8n वेबहुक से बदलना है।
+            const webhookUrl = 'https://your-n8n-instance.com/webhook/pli-form';  // इसे बदलना जरूरी है
+
+            try {
+                let response = await fetch(webhookUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                if (response.ok) {
+                    // सफलता संदेश दिखाएं और फॉर्म खाली करें
+                    document.getElementById('successMessage').style.display = 'block';
+                    document.getElementById('pliForm').reset();
+                    // 5 सेकंड बाद संदेश छुपा दें
+                    setTimeout(() => {
+                        document.getElementById('successMessage').style.display = 'none';
+                    }, 5000);
+                } else {
+                    alert('कुछ गड़बड़ी हुई, कृपया बाद में प्रयास करें।');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('नेटवर्क समस्या, फिर कोशिश करें।');
+            }
+        });
+    </script>
+</body>
+</html>
